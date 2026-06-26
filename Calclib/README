@@ -1,0 +1,11 @@
+Основной класс: EngineeringCalc
+Библиотеку можно вызвать прописав:
+from Calclib import EngineeringCalc
+y = EngineeringCalc()
+функции содержащиеся в классе:
+writeinto(self, x, a, b)
+x - некая функция, воспринимает string из списка: /,*,-,+,^,sqrt,sqrt^,sin,cos,tan,cot,inrad,indegree,asin,acos,atan,acot,log,ln,e^,log_
+a - первое число, над которым проводится действие, предполагает float значения
+b - если функция предпологает, второе число для операции, степень или основание. В противном случае игнорируется
+clearhist(self) - очищает историю
+showhistory(self,b) - выводит строку истории b - номер строки
